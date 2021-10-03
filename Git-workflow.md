@@ -4,6 +4,7 @@
 `git checkout <branch>` - make sure you commit in current branch before switching!!!
 
 ## 2.) Pull in remote changes:
+
 `git checkout <branch>` - switch to the branch you want to update
 `git pull`
 
